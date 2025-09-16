@@ -107,7 +107,7 @@ local function send_polls_message_to_all(room, data_str)
     end
 end
 
-process_host_module(muc_domain_prefix..'.'..main_virtual_host, function(host_module, host)
+local setup_muc_component = function(host_module, host)
     -- Sets up poll data in new rooms.
     host_module:hook("muc-room-created", function(event)
         local room = event.room;
@@ -315,7 +315,10 @@ process_host_module(muc_domain_prefix..'.'..main_virtual_host, function(host_mod
         end
         send_polls_message(room, json_msg_str, event.occupant.jid);
     end);
-end);
+end
+
+process_host_module(muc_domain_prefix..'.'..main_virtual_host, setup_muc_component);
+process_host_module('breakout.' .. main_virtual_host, setup_muc_component);
 
 process_host_module(main_virtual_host, function(host_module)
     module:context(host_module.host):fire_event('jitsi-add-identity', {
