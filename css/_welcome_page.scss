@@ -240,7 +240,7 @@ body.welcome-page {
         color: $welcomePageDescriptionColor;
         padding: 4px;
         position: absolute;
-        top: calc(25px - #{$welcomePageHeaderContainerMarginTop});
+        top: calc(35px - #{$welcomePageHeaderContainerMarginTop});
         right: 0;
         z-index: $zindex2;
 
