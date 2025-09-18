@@ -282,7 +282,7 @@ class WelcomePage extends AbstractWelcomePage<IProps> {
 
                 <div className = 'welcome-cards-container'>
                     <div className = 'welcome-card-column'>
-                        <div className = 'welcome-tabs welcome-card welcome-card--blue'>
+                        <div className = 'welcome-tabs welcome-card welcome-card--grey'>
                             {this._renderTabs()}
                         </div>
                         {showAdditionalCard

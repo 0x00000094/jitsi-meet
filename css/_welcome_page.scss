@@ -133,7 +133,7 @@ body.welcome-page {
                 display: flex;
                 width: 100%;
                 text-align: left;
-                color: #253858;
+                color: #323232;
             }
 
             .enter-room-input-container {
@@ -151,7 +151,7 @@ body.welcome-page {
                     padding-left: 10px;
 
                     &.focus-visible {
-                        outline: auto 2px #005fcc;
+                        outline: auto 2px #4e4e4e;
                     }
                 }
             }
@@ -190,7 +190,7 @@ body.welcome-page {
         .tab-buttons {
             background-color: #c7ddff;
             border-radius: 6px;
-            color: #0163FF;
+            color: #6AE9C5;
             font-size: 0.875rem;
             line-height: 1.125rem;
             margin: 4px;
@@ -221,7 +221,7 @@ body.welcome-page {
         font-size: 0.875rem;
         background: $welcomePageButtonBg;
         border-radius: 3px;
-        color: #FFFFFF;
+        color: #323232;
         cursor: pointer;
         padding: 16px 20px;
         transition: all 0.2s;
@@ -235,12 +235,12 @@ body.welcome-page {
     }
 
     .welcome-page-settings {
-        background: rgba(255, 255, 255, 0.38);
+        background: transparent;
         border-radius: 3px;
         color: $welcomePageDescriptionColor;
         padding: 4px;
         position: absolute;
-        top: calc(35px - #{$welcomePageHeaderContainerMarginTop});
+        top: calc(25px - #{$welcomePageHeaderContainerMarginTop});
         right: 0;
         z-index: $zindex2;
 
@@ -308,7 +308,7 @@ body.welcome-page {
         }
 
         &--blue {
-            background: #D5E5FF;
+            background: #F2F3F4;
         }
 
         &--grey {
@@ -317,7 +317,7 @@ body.welcome-page {
     }
 
     .welcome-footer {
-        background: #131519;
+        background: #272727;
         color: #fff;
         margin-top: 40px;
         position: relative;

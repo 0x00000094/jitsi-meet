@@ -1,6 +1,6 @@
 .meetings-list {
     font-size: 0.875rem;
-    color: #253858;
+    color: #323232;
     line-height: 1.25rem;
     text-align: left;
     text-overflow: ellipsis;
@@ -129,7 +129,7 @@
 
         &.with-click-handler:hover,
         &.with-click-handler:focus {
-            background-color: #c7ddff;
+            background-color: rgba(106, 233, 197, 0.7);
         }
 
         .add-button {
@@ -157,7 +157,7 @@
         position: absolute;
 
         &>svg {
-            fill: #0074e0;
+            fill: #3c3c3c;
         }
     }
 
@@ -170,7 +170,7 @@
 
         .delete-meeting:hover {
             &>svg {
-                fill: #4687ED;
+                fill: #636363;
             }
         }
     }
